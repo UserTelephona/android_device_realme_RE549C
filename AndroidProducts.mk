@@ -6,7 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_RE549C
+    $(LOCAL_DIR)/twrp_RE549C.mk
 
 COMMON_LUNCH_CHOICES := \
     twrp_RE549C-user \
