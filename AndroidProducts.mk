@@ -9,6 +9,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/twrp_RE549C
 
 COMMON_LUNCH_CHOICES := \
-    omni_RE549C-user \
-    omni_RE549C-userdebug \
-    omni_RE549C-eng
+    twrp_RE549C-user \
+    twrp_RE549C-userdebug \
+    twrp_RE549C-eng
